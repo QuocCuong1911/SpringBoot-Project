@@ -8,9 +8,6 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
 
 import com.poly.entity.Category;
-import com.poly.service.CategoryService;
-
-
 
 @CrossOrigin("*")
 @RestController

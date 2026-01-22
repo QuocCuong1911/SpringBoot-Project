@@ -10,7 +10,6 @@ import com.poly.entity.Account;
 import com.poly.entity.Authority;
 import com.poly.entity.Role;
 
-import jakarta.annotation.PostConstruct;
 
 @Service
 public class DataInitializer implements CommandLineRunner{

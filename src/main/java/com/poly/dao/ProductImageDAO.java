@@ -1,7 +1,7 @@
 package com.poly.dao;
 
 
-import com.poly.entity.Product;
+
 import com.poly.entity.ProductImage;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;

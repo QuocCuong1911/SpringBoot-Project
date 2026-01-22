@@ -1,6 +1,5 @@
 package com.poly.rest.controller;
 
-import com.poly.entity.OrderDetail;
 import com.poly.service.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -14,9 +13,6 @@ import com.poly.entity.Account;
 import com.poly.entity.Order;
 import com.poly.entity.Role;
 
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
 
 @CrossOrigin("*")
 @RestController

@@ -31,3 +31,24 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### ===== Eclipse build output =====
+bin/
+
+### ===== Spring Boot logs =====
+logs/
+*.log
+
+### ===== Upload / runtime files =====
+uploads/
+upload/
+images/uploads/
+
+### ===== OS =====
+Thumbs.db
+.DS_Store
+
+### ===== Environment config (optional but recommended) =====
+application-local.properties
+application-dev.properties
+application-prod.properties

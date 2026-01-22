@@ -2,7 +2,6 @@ package com.poly.controller;
 
 import com.poly.entity.BlogPost;
 import com.poly.entity.Product;
-import com.poly.entity.ProductImage;
 import com.poly.service.BlogService;
 import com.poly.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;

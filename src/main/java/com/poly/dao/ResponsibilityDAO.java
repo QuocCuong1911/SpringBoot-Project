@@ -1,6 +1,6 @@
 package com.poly.dao;
 
-import com.poly.entity.Account;
+
 import com.poly.entity.Responsibility;
 
 import java.util.Optional;

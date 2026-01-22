@@ -1,12 +1,10 @@
 package com.poly.dto;
 
 import java.io.Serializable;
-import java.util.Date;
+
 import java.util.List;
 
-import com.poly.entity.Authority;
-import com.poly.entity.BlogPost;
-import com.poly.entity.Order;
+
 import com.poly.enums.GenderEnum;
 
 import lombok.AllArgsConstructor;

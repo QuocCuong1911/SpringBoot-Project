@@ -2,7 +2,6 @@ package com.poly.service;
 
 import java.util.List;
 
-import com.poly.entity.Order;
 import com.poly.entity.OrderStatus;
 
 public interface OrderStatusService {

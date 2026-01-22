@@ -1,6 +1,6 @@
 package com.poly.rest.controller;
 
-import java.io.Console;
+
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -21,7 +21,7 @@ import com.poly.service.AuthorityService;
 import com.poly.service.EmailService;
 import com.poly.service.RoleService;
 
-import jakarta.servlet.http.HttpServlet;
+
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;
 import jakarta.validation.Valid;

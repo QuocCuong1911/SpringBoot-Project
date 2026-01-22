@@ -1,6 +1,5 @@
 package com.poly.dao;
 
-import com.poly.entity.Order;
 import com.poly.entity.OrderStatus;
 
 import java.util.List;

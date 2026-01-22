@@ -3,7 +3,6 @@ package com.poly.rest.controller;
 import com.poly.dto.LuckySpinDTO;
 import com.poly.entity.Account;
 import com.poly.entity.LuckySpin;
-import com.poly.entity.Product;
 import com.poly.entity.Voucher;
 import com.poly.service.AccountService;
 import com.poly.service.LuckSpinService;
@@ -24,7 +23,7 @@ import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.List;
 import java.util.Map;
-import java.util.concurrent.atomic.AtomicInteger;
+
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
 

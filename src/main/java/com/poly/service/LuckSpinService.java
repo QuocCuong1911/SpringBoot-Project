@@ -1,7 +1,7 @@
 package com.poly.service;
 
 import com.poly.dto.LuckySpinDTO;
-import com.poly.entity.BlogPost;
+
 import com.poly.entity.LuckySpin;
 
 import java.util.List;

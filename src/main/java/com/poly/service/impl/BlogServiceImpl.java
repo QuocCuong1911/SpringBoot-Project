@@ -2,7 +2,7 @@ package com.poly.service.impl;
 
 import com.poly.dao.BlogPostDAO;
 import com.poly.entity.BlogPost;
-import com.poly.entity.Product;
+
 import com.poly.service.BlogService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;

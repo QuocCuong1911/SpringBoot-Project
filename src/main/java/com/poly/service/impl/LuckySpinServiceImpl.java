@@ -9,7 +9,7 @@ import org.springframework.stereotype.Service;
 import com.poly.dao.LuckySpinDAO;
 import com.poly.dto.LuckySpinDTO;
 import com.poly.dto.LuckySpinDTOMapper;
-import com.poly.entity.LuckySpin;
+
 import com.poly.service.LuckySpinService;
 
 @Service
